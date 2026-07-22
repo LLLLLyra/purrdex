@@ -1,0 +1,56 @@
+# Installation
+
+## Requirements
+
+- Codex Desktop with custom v2 pet support
+- macOS or another Unix-like environment for the included shell installer
+- A shell with standard `cp`, `mkdir`, and `mktemp` commands
+
+## Install with the script
+
+From the repository root:
+
+```bash
+./scripts/install.sh
+```
+
+Install selected packages by ID:
+
+```bash
+./scripts/install.sh jinyan-maine-coon lumi
+```
+
+The default destination is:
+
+```text
+~/.codex/pets/<pet-id>/
+```
+
+If `CODEX_HOME` is set, the installer uses `$CODEX_HOME/pets` instead.
+
+## Manual installation
+
+Copy both files from a package directory into a directory whose name matches the manifest ID:
+
+```bash
+mkdir -p ~/.codex/pets/lumi
+cp pets/lumi/pet.json pets/lumi/spritesheet.webp ~/.codex/pets/lumi/
+```
+
+Restart Codex Desktop after copying the files. The pet should then appear in the app's pet selector.
+
+## Existing installations
+
+The installer refuses to overwrite an existing package by default. Use `--force` only after reviewing the package you are replacing:
+
+```bash
+./scripts/install.sh --force lumi
+```
+
+## Troubleshooting
+
+- Confirm the package directory name matches the `id` in `pet.json`.
+- Confirm both `pet.json` and `spritesheet.webp` are present.
+- Run `python3 scripts/verify.py` from the repository root.
+- Confirm `spriteVersionNumber` is `2` and the atlas is `1536x2288`.
+- Fully quit and restart Codex Desktop after installation.

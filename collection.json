@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "name": "Codex Cat Pets",
+  "license": "Apache-2.0",
+  "pets": [
+    {
+      "id": "jinyan-maine-coon",
+      "displayName": "Jinyan (金焰)",
+      "breed": "Maine Coon",
+      "packagePath": "pets/jinyan-maine-coon",
+      "previewPath": "previews/jinyan-maine-coon.png",
+      "spritesheetSha256": "c5e01c8924f917db62da59338d61224d98b7c19f2003abc40bb2375f382289b6"
+    },
+    {
+      "id": "lumi",
+      "displayName": "Lumi",
+      "breed": "Ragdoll",
+      "packagePath": "pets/lumi",
+      "previewPath": "previews/lumi.png",
+      "spritesheetSha256": "5455f1b82d790019eb0208b627c5f1dcf849b352e69e94e04c6fa68ca2629910"
+    }
+  ]
+}

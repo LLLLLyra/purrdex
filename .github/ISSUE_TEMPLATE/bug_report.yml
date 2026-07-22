@@ -1,0 +1,35 @@
+name: Bug report
+description: Report an installation or animation problem
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: dropdown
+    id: pet
+    attributes:
+      label: Pet
+      options:
+        - jinyan-maine-coon
+        - lumi
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the affected animation and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Codex Desktop version and operating system.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification output
+      description: Paste the output of `python3 scripts/verify.py`.
