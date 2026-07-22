@@ -17,8 +17,8 @@ From the repository root:
 Install selected packages by ID:
 
 ```bash
-./purrdex install jinyan-maine-coon
-./purrdex install lumi
+./purrdex install maine-coon
+./purrdex install ragdoll
 ```
 
 The default destination is:
@@ -34,8 +34,8 @@ If `CODEX_HOME` is set, the installer uses `$CODEX_HOME/pets` instead.
 Copy both files from a package directory into a directory whose name matches the manifest ID:
 
 ```bash
-mkdir -p ~/.codex/pets/lumi
-cp pets/lumi/pet.json pets/lumi/spritesheet.webp ~/.codex/pets/lumi/
+mkdir -p ~/.codex/pets/ragdoll
+cp pets/ragdoll/pet.json pets/ragdoll/spritesheet.webp ~/.codex/pets/ragdoll/
 ```
 
 Restart Codex Desktop after copying the files. The pet should then appear in the app's pet selector.
@@ -45,7 +45,7 @@ Restart Codex Desktop after copying the files. The pet should then appear in the
 The installer refuses to overwrite an existing package by default. Use `--force` only after reviewing the package you are replacing:
 
 ```bash
-./purrdex install --force lumi
+./purrdex install --force ragdoll
 ```
 
 ## Troubleshooting

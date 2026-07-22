@@ -18,8 +18,8 @@ Usage:
   ./purrdex version
 
 Examples:
-  ./purrdex install lumi
-  ./purrdex install jinyan-maine-coon
+  ./purrdex install ragdoll
+  ./purrdex install maine-coon
   ./purrdex install --all
 EOF
 }
@@ -36,8 +36,8 @@ case "$command_name" in
       exit 2
     fi
     cat <<'EOF'
-jinyan-maine-coon  Jinyan (金焰)  Golden Maine Coon
-lumi                Lumi            Seal-bicolor Ragdoll
+maine-coon  Maine Coon  Golden Maine Coon
+ragdoll     Ragdoll     Seal-bicolor Ragdoll
 EOF
     ;;
   install)

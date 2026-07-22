@@ -13,7 +13,7 @@ usage() {
 Usage: ./scripts/install.sh [--force] [pet-id ...]
 
 Install all pets when no pet IDs are supplied.
-Available IDs: jinyan-maine-coon, lumi
+Available IDs: maine-coon, ragdoll
 EOF
 }
 
@@ -38,7 +38,7 @@ for arg in "$@"; do
 done
 
 if [[ ${#PET_IDS[@]} -eq 0 ]]; then
-  PET_IDS=(jinyan-maine-coon lumi)
+  PET_IDS=(maine-coon ragdoll)
 fi
 
 mkdir -p "$DEST_ROOT"

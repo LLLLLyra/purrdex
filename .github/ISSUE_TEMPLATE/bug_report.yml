@@ -9,8 +9,8 @@ body:
     attributes:
       label: Pet
       options:
-        - jinyan-maine-coon
-        - lumi
+        - maine-coon
+        - ragdoll
         - Other
     validations:
       required: true

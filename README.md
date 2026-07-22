@@ -2,7 +2,7 @@
 
 Cute cats. Cool moves. One tiny CLI for Codex Desktop.
 
-This repository currently includes two Codex v2 pets: Jinyan, a golden Maine Coon, and Lumi, a blue-eyed seal-bicolor Ragdoll. Each package contains a validated `1536x2288` WebP sprite atlas and a Codex-compatible `pet.json` manifest.
+This repository currently includes two Codex v2 pets: a golden Maine Coon and a blue-eyed seal-bicolor Ragdoll. Each package contains a validated `1536x2288` WebP sprite atlas and a Codex-compatible `pet.json` manifest.
 
 > [!NOTE]
 > This is an independent community project and is not affiliated with or endorsed by OpenAI.
@@ -11,16 +11,16 @@ This repository currently includes two Codex v2 pets: Jinyan, a golden Maine Coo
 
 | Pet | Breed | Package ID | Preview |
 | --- | --- | --- | --- |
-| Jinyan (金焰) | Golden Maine Coon | `jinyan-maine-coon` | [View contact sheet](previews/jinyan-maine-coon.png) |
-| Lumi | Seal-bicolor Ragdoll | `lumi` | [View contact sheet](previews/lumi.png) |
+| Maine Coon | Golden Maine Coon | `maine-coon` | [View contact sheet](previews/maine-coon.png) |
+| Ragdoll | Seal-bicolor Ragdoll | `ragdoll` | [View contact sheet](previews/ragdoll.png) |
 
-### Jinyan — Maine Coon
+### Maine Coon
 
-![Jinyan animation contact sheet](previews/jinyan-maine-coon.png)
+![Maine Coon animation contact sheet](previews/maine-coon.png)
 
-### Lumi — Ragdoll
+### Ragdoll
 
-![Lumi animation contact sheet](previews/lumi.png)
+![Ragdoll animation contact sheet](previews/ragdoll.png)
 
 ## CLI
 
@@ -42,8 +42,8 @@ Clone the repository and run:
 To install one pet only:
 
 ```bash
-./purrdex install jinyan-maine-coon
-./purrdex install lumi
+./purrdex install maine-coon
+./purrdex install ragdoll
 ```
 
 The installer copies each package to `${CODEX_HOME:-$HOME/.codex}/pets/<pet-id>`. Restart Codex Desktop after installation, then select the pet in the app's appearance or pet settings.
@@ -51,7 +51,7 @@ The installer copies each package to `${CODEX_HOME:-$HOME/.codex}/pets/<pet-id>`
 If a package with the same ID is already installed, the script stops instead of overwriting it. Pass `--force` to replace an existing package:
 
 ```bash
-./purrdex install --force lumi
+./purrdex install --force ragdoll
 ```
 
 See [Installation](docs/INSTALLATION.md) for manual steps and troubleshooting.
@@ -72,8 +72,8 @@ It checks package metadata, file hashes, sprite version, and the required v2 atl
 purrdex/
 ├── purrdex
 ├── pets/
-│   ├── jinyan-maine-coon/
-│   └── lumi/
+│   ├── maine-coon/
+│   └── ragdoll/
 ├── previews/
 ├── docs/
 └── scripts/
