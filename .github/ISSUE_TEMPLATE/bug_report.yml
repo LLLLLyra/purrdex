@@ -32,4 +32,4 @@ body:
     id: verification
     attributes:
       label: Verification output
-      description: Paste the output of `python3 scripts/verify.py`.
+      description: Paste the output of `./purrdex verify`.

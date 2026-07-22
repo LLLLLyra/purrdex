@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping improve Codex Cat Pets.
+Thank you for helping improve Purrdex.
 
 ## Before opening a pull request
 
@@ -8,7 +8,7 @@ Thank you for helping improve Codex Cat Pets.
 2. Add the complete pet package under `pets/<pet-id>/`.
 3. Include a contact-sheet preview under `previews/`.
 4. Add the pet to `collection.json` and update the README table.
-5. Run `python3 scripts/verify.py` and include the result in the pull request.
+5. Run `./purrdex verify` and include the result in the pull request.
 
 ## Pet quality requirements
 

@@ -42,4 +42,4 @@ Rows 0–8 contain the standard animation states:
 
 Rows 9–10 contain sixteen look directions in clockwise order, beginning at up/12 o'clock. Transparent pixels surround each sprite.
 
-This repository distributes only complete, validated v2 packages. Generation sources and intermediate row assets are intentionally excluded from installable packages.
+Purrdex distributes only complete, validated v2 packages. Generation sources and intermediate row assets are intentionally excluded from installable packages.

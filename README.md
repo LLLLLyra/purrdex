@@ -1,6 +1,6 @@
-# Codex Cat Pets
+# Purrdex
 
-Community-made animated cat pets for the Codex desktop app.
+Cute cats. Cool moves. One tiny CLI for Codex Desktop.
 
 This repository currently includes two Codex v2 pets: Jinyan, a golden Maine Coon, and Lumi, a blue-eyed seal-bicolor Ragdoll. Each package contains a validated `1536x2288` WebP sprite atlas and a Codex-compatible `pet.json` manifest.
 
@@ -22,19 +22,28 @@ This repository currently includes two Codex v2 pets: Jinyan, a golden Maine Coo
 
 ![Lumi animation contact sheet](previews/lumi.png)
 
+## CLI
+
+Purrdex ships with a dependency-light command-line interface:
+
+```bash
+./purrdex list
+./purrdex verify
+```
+
 ## Install
 
 Clone the repository and run:
 
 ```bash
-./scripts/install.sh
+./purrdex install --all
 ```
 
 To install one pet only:
 
 ```bash
-./scripts/install.sh jinyan-maine-coon
-./scripts/install.sh lumi
+./purrdex install jinyan-maine-coon
+./purrdex install lumi
 ```
 
 The installer copies each package to `${CODEX_HOME:-$HOME/.codex}/pets/<pet-id>`. Restart Codex Desktop after installation, then select the pet in the app's appearance or pet settings.
@@ -42,7 +51,7 @@ The installer copies each package to `${CODEX_HOME:-$HOME/.codex}/pets/<pet-id>`
 If a package with the same ID is already installed, the script stops instead of overwriting it. Pass `--force` to replace an existing package:
 
 ```bash
-./scripts/install.sh --force lumi
+./purrdex install --force lumi
 ```
 
 See [Installation](docs/INSTALLATION.md) for manual steps and troubleshooting.
@@ -52,7 +61,7 @@ See [Installation](docs/INSTALLATION.md) for manual steps and troubleshooting.
 Run the repository's dependency-free verifier before installing or contributing:
 
 ```bash
-python3 scripts/verify.py
+./purrdex verify
 ```
 
 It checks package metadata, file hashes, sprite version, and the required v2 atlas dimensions.
@@ -60,7 +69,8 @@ It checks package metadata, file hashes, sprite version, and the required v2 atl
 ## Repository layout
 
 ```text
-codex-cat-pets/
+purrdex/
+├── purrdex
 ├── pets/
 │   ├── jinyan-maine-coon/
 │   └── lumi/
@@ -69,7 +79,7 @@ codex-cat-pets/
 └── scripts/
 ```
 
-The package format is documented in [Pet package format](docs/PET_FORMAT.md).
+The package format is documented in [Pet package format](docs/PET_FORMAT.md). The lower-level scripts remain available for maintainers, but end users can do everything through `./purrdex`.
 
 ## Contributing
 
