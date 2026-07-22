@@ -81,6 +81,35 @@ purrdex/
 
 The package format is documented in [Pet package format](docs/PET_FORMAT.md). The lower-level scripts remain available for maintainers, but end users can do everything through `./purrdex`.
 
+## Wishlist
+
+Purrdex is intentionally small today, but the cat tree has plenty of room to grow. Suggestions and pull requests are welcome—[open an issue](https://github.com/LLLLLyra/purrdex/issues/new) to propose a cat or vote for an improvement.
+
+### More cats
+
+- [ ] Silver-tabby Maine Coon
+- [ ] Traditional seal-point Ragdoll
+- [ ] Orange tabby
+- [ ] Tuxedo cat
+- [ ] British Shorthair
+- [ ] Siamese
+- [ ] Black cat
+- [ ] Calico
+- [ ] Community-designed original cats and seasonal variants
+
+Every new pet should preserve a distinctive silhouette and personality across all nine standard animations and sixteen look directions.
+
+### Bug fixes and polish
+
+- [ ] Make multi-pet installation transactional, with automatic rollback when one package fails.
+- [ ] Generate `purrdex list` directly from `collection.json` instead of maintaining a second hard-coded catalog.
+- [ ] Add safe `update`, `uninstall`, and `restore` commands with explicit backups.
+- [ ] Support installing a versioned pet directly from a GitHub Release without cloning the full repository.
+- [ ] Add native PowerShell installation support and document Windows and Linux paths.
+- [ ] Expand CI beyond dimensions and hashes to catch transparency, empty-cell, animation-order, and look-direction regressions.
+- [ ] Add per-pet version metadata and compatibility checks for future Codex sprite formats.
+- [ ] Improve error messages when Codex Desktop, `CODEX_HOME`, or a package directory cannot be detected.
+
 ## Contributing
 
 Bug reports, documentation improvements, and new cat pets are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
